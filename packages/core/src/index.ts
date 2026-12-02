@@ -37,9 +37,9 @@ export interface TypedDocumentNode<
  * type VariablesType = VariablesOf<typeof myFragment>; // Now it's V
  */
 export type TypedFragmentDocumentNode<
-  TResult,
-  TFragmentVariables,
-  TOperationVariables,
+  TResult = { [key: string]: any },
+  TFragmentVariables = { [key: string]: any },
+  TOperationVariables = { [key: string]: never },
 > = TypedDocumentNode<TResult, TOperationVariables> &
   FragmentVariablesDecoration<TFragmentVariables>;
 
