@@ -9,6 +9,15 @@ export interface DocumentTypeDecoration<TResult, TVariables> {
   __apiType?: (variables: TVariables) => TResult;
 }
 
+export interface FragmentVariablesDecoration<TFragmentVariables> {
+  /**
+   * This type is used to ensure that the fragment variables you pass in to the fragment are assignable to
+   * FragmentVariables. The method is never actually implemented, but the type is valid because we list it
+   * as optional
+   */
+  __fragmentVariables?: (fragmentVariables: TFragmentVariables) => void;
+};
+
 export interface TypedDocumentNode<
   TResult = { [key: string]: any },
   TVariables = { [key: string]: any }
