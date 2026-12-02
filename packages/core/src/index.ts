@@ -77,5 +77,8 @@ export type VariablesOf<T> = T extends DocumentTypeDecoration<
  * const myFragment = { ... }; // TypedFragmentDocumentNode<R, F, V>
  * type FragmentVariablesType = FragmentVariablesOf<typeof myFragment>; // Now it's F
  */
-export type FragmentVariablesOf<T> =
-  T extends FragmentVariablesDecoration<infer VariablesType> ? VariablesType : never;
+export type FragmentVariablesOf<T> = T extends FragmentVariablesDecoration<
+  infer VariablesType
+> 
+  ? VariablesType 
+  : never;
