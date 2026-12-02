@@ -39,6 +39,7 @@ export type ResultOf<T> = T extends DocumentTypeDecoration<
 
 /**
  * Helper for extracting a TypeScript type for operation variables from a TypedDocumentNode and TypedDocumentString.
+ * For a TypedFragmentDocumentNode, this returns the operation variables. Use FragmentVariablesOf to get the fragment variables.
  * @example
  * const myQuery = { ... }; // TypedDocumentNode<R, V>
  * type VariablesType = VariablesOf<typeof myQuery>; // Now it's V
