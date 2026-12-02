@@ -25,6 +25,25 @@ export interface TypedDocumentNode<
     DocumentTypeDecoration<TResult, TVariables> {}
 
 /**
+ * A TypedDocumentNode for fragment documents that also tracks fragment variables.
+ *
+ * Fragment variables are defined on the fragment and provided as arguments to fragment spreads.
+ * Operation variables are provided to the operation that includes the fragment. Tracking them
+ * separately allows each to be typed independently.
+ * @example
+ * const myFragment = { ... }; // TypedFragmentDocumentNode<R, F, V>
+ * type ResultType = ResultOf<typeof myFragment>; // Now it's R
+ * type FragmentVariablesType = FragmentVariablesOf<typeof myFragment>; // Now it's F
+ * type VariablesType = VariablesOf<typeof myFragment>; // Now it's V
+ */
+export type TypedFragmentDocumentNode<
+  TResult,
+  TFragmentVariables,
+  TOperationVariables,
+> = TypedDocumentNode<TResult, TOperationVariables> &
+  FragmentVariablesDecoration<TFragmentVariables>;
+
+/**
  * Helper for extracting a TypeScript type for operation result from a TypedDocumentNode and TypedDocumentString.
  * @example
  * const myQuery = { ... }; // TypedDocumentNode<R, V>
