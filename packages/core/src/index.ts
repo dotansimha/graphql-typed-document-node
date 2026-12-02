@@ -49,3 +49,13 @@ export type VariablesOf<T> = T extends DocumentTypeDecoration<
 >
   ? VariablesType
   : never;
+
+/**
+ * Helper for extracting a TypeScript type for fragment variables from a TypedFragmentDocumentNode.
+ * Use VariablesOf to get the operation variables.
+ * @example
+ * const myFragment = { ... }; // TypedFragmentDocumentNode<R, F, V>
+ * type FragmentVariablesType = FragmentVariablesOf<typeof myFragment>; // Now it's F
+ */
+export type FragmentVariablesOf<T> =
+  T extends FragmentVariablesDecoration<infer VariablesType> ? VariablesType : never;
