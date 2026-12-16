@@ -16,7 +16,7 @@ export interface FragmentVariablesDecoration<TFragmentVariables> {
    * as optional
    */
   __fragmentVariables?: (fragmentVariables: TFragmentVariables) => void;
-};
+}
 
 export interface TypedDocumentNode<
   TResult = { [key: string]: any },
