@@ -198,8 +198,8 @@ importers:
         specifier: 5.0.1
         version: 5.0.1(typescript@4.9.5)
       graphql:
-        specifier: 16.8.1
-        version: 16.8.1
+        specifier: 17.1.0
+        version: 17.1.0
       typescript:
         specifier: 4.9.5
         version: 4.9.5
@@ -208,7 +208,7 @@ importers:
     dependencies:
       graphql:
         specifier: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
-        version: 16.8.1
+        version: 17.1.0
     publishDirectory: dist
 
 packages:
@@ -673,9 +673,9 @@ packages:
   graceful-fs@4.2.12:
     resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
 
-  graphql@16.8.1:
-    resolution: {integrity: sha512-59LZHPdGZVh695Ud9lRzPBVTtlX9ZCV150Er2W43ro37wVof0ctenSaskPPjN7lVTIN8mSZt8PHUNKZuNQUuxw==}
-    engines: {node: ^12.22.0 || ^14.16.0 || ^16.0.0 || >=17.0.0}
+  graphql@17.1.0:
+    resolution: {integrity: sha512-JKCOa7rSQNrket/JFhuua86hljUO+IIpyUHfKxlKD6FEfbrLX8jc1FDrA0KPKI+s8OspBCF/5npYccAICHXPpQ==}
+    engines: {node: ^22.0.0 || ^24.0.0 || >=26.0.0}
 
   human-id@4.2.2:
     resolution: {integrity: sha512-Z+8unD6em/MJwyrkWQ2M3wygRGI1+MztbutiNwk1DCuEPXOZRWGjtcMPZYP1exY9iNZMhd7ZOSMQSo9WYtiQRw==}
@@ -1686,7 +1686,7 @@ snapshots:
 
   graceful-fs@4.2.12: {}
 
-  graphql@16.8.1: {}
+  graphql@17.1.0: {}
 
   human-id@4.2.2: {}
 
